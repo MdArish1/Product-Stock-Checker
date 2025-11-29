@@ -1,0 +1,8 @@
+#project stock checker
+product_units = int(input("Enter number of product units available: "))
+if product_units >= 5:
+    print("Available")
+elif product_units > 0 and product_units < 5:
+    print("Last few left")
+elif product_units == 0:
+     print("Unavailable")
